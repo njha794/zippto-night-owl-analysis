@@ -1,9 +1,6 @@
 # zippto-night-owl-analysis
 End-to-end unit economics, data quality audit, and A/B test analysis evaluating the profitability of Zippto's midnight-to-4 AM grocery delivery launch.
 
-
-# Zippto Night Owl: Unit Economics & Experiment Analysis Report
-
 - **Live Interactive Dashboard:** https://zippto-night-owl-rishav.streamlit.app/
 - **GitHub Repository:** https://github.com
 
